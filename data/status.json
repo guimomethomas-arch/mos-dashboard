@@ -1,0 +1,6 @@
+{
+ "updatedAt": "2026-12-01T09:31:00Z",
+ "note": "Instantané initial (Yahoo Finance via Firecrawl, FRED, Shiller). Remplacé à la première exécution du workflow.",
+ "series": {},
+ "macro": {}
+}

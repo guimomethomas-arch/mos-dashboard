@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1433">
+<meta name="description" content="Tableau de bord d'aide à la décision : Market Opportunity Score des marchés internationaux, simulateur DCA, portefeuille, risque et alertes.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="MOS">
+<title>MOS — Tableau de bord marchés</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700;800&family=Red+Hat+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app/style.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const t=c.closest('table');c.dataset.l=(t&&t.rows[0]&&t.rows[0].cells[i])?t.rows[0].cells[i].textContent:''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M4 22a11 11 0 0 1 22 0" fill="none" stroke="var(--line)" stroke-width="4" stroke-linecap="round"/><path d="M4 22a11 11 0 0 1 17.8-8.6" fill="none" stroke="var(--g)" stroke-width="4" stroke-linecap="round"/><circle cx="21.8" cy="13.4" r="3" fill="var(--ink)"/></svg><span>MOS <span class="long mute" style="font-weight:600">· Market Opportunity Score</span></span></div>
+  <div class="status">
+    <span class="pill" id="dataPill"><span class="dot" id="dataDot"></span><span id="dataTxt">Chargement des données…</span></span>
+    <button class="btn sm" id="btnInstall" hidden>Installer l'application</button><button class="btn sm" id="btnRefresh" title="Recharger les dernières données publiées">Actualiser</button>
+  </div>
+</header>
+<nav class="tabs" id="tabs" aria-label="Sections">
+  <a href="#marches">Marchés</a><a href="#analyse">Analyse</a><a href="#simulateur">Simulateur</a><a href="#backtest">Backtest</a><a href="#portefeuille">Portefeuille</a><a href="#risque">Risque</a><a href="#alertes">Alertes <span class="badge" id="alertBadge" hidden></span></a><a href="#reglages">Réglages</a><a href="#methode">Méthode</a><a href="#rapide">Vue rapide</a>
+</nav>
+<main>
+  <section class="view" id="v-marches"><div class="empty">Chargement de l'historique des marchés…</div></section>
+  <section class="view" id="v-analyse" hidden></section>
+  <section class="view" id="v-simulateur" hidden></section>
+  <section class="view" id="v-backtest" hidden></section>
+  <section class="view" id="v-portefeuille" hidden></section>
+  <section class="view" id="v-risque" hidden></section>
+  <section class="view" id="v-alertes" hidden></section>
+  <section class="view" id="v-reglages" hidden></section>
+  <section class="view" id="v-methode" hidden></section>
+  <section class="view" id="v-rapide" hidden></section>
+  <p class="disc">Outil d'aide à la décision fondé sur un modèle statistique. Les scores, signaux et simulations décrivent des conditions passées et présentes ; ils ne garantissent aucune performance future et ne constituent pas un conseil en investissement. Données de marché retardées (clôtures quotidiennes), indices de prix hors dividendes sauf mention contraire.</p>
+</main>
+<div class="toast" id="toast" hidden></div>
+<script type="module" src="app/app.js"></script>
+</body>
+</html>

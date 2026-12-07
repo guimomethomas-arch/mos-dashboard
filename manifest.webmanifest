@@ -1,0 +1,21 @@
+{
+  "name": "MOS — Market Opportunity Score",
+  "short_name": "MOS",
+  "description": "Aide à la décision pour les investissements boursiers internationaux",
+  "lang": "fr",
+  "start_url": "./#marches",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1433",
+  "theme_color": "#0b1433",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Vue rapide", "url": "./#rapide", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Portefeuille", "url": "./#portefeuille", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

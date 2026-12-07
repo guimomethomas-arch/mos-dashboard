@@ -1,0 +1,9 @@
+{
+  "dailySummary": true,
+  "rules": [
+    {"id": "a1", "sym": "IWDA.AS", "type": "mos_up", "val": 60, "on": true},
+    {"id": "a2", "sym": "IWDA.AS", "type": "drop1d", "val": 3, "on": true},
+    {"id": "a3", "sym": "^GSPC", "type": "sig_change", "val": 0, "on": true},
+    {"id": "a4", "sym": "^GSPC", "type": "opp", "val": 0, "on": true}
+  ]
+}

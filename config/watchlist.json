@@ -1,0 +1,4 @@
+{
+  "_aide": "Ajoutez ici les tickers Yahoo Finance de vos positions (ex. CW8.PA, AAPL, MC.PA) pour que leur cours soit mis à jour chaque soir.",
+  "tickers": ["CW8.PA", "ESE.PA"]
+}
