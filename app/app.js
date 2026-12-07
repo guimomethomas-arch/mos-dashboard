@@ -34,7 +34,7 @@ function bindSync(){const f=$('#sbF');if(f)f.onsubmit=e=>{e.preventDefault();con
 /* ============================ chargement des données ============================ */
 let STATUS=null,QUOTES={},PUSH=null;
 
-async function fetchJSON(url){const r=await fetch(url);if(!r.ok)throw new Error(url+' '+r.status);return r.json()}
+async function fetchJSON(url){const r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw new Error(url+' '+r.status);return r.json()}
 function expectedClose(){let d=new Date(Date.now()-22*36e5);d=new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()));while(d.getUTCDay()===0||d.getUTCDay()===6)d=new Date(d-864e5);return d.toISOString().slice(0,10)}
 async function loadAll(bust){const q=bust?`?t=${Date.now()}`:'';
   const[p,m]=await Promise.all([fetchJSON('data/prices.json'+q),fetchJSON('data/macro.json'+q)]);
@@ -412,7 +412,7 @@ async function refreshData(){if(busy||!READY)return;busy=true;const b=$('#btnRef
   catch(e){toast('Impossible de recharger les données (hors ligne ?) : affichage de la dernière version enregistrée.',6000)}finally{busy=false;b.disabled=false;b.textContent='Actualiser'}}
 let installEvt=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;const b=$('#btnInstall');if(b)b.hidden=false});
 $('#btnInstall').onclick=async()=>{if(!installEvt)return;installEvt.prompt();try{await installEvt.userChoice}catch(e){}installEvt=null;$('#btnInstall').hidden=true};
-function registerSW(){if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(e=>console.warn('sw',e))}
+function registerSW(){if(!('serviceWorker'in navigator)||!(location.protocol==='https:'||location.hostname==='localhost'))return;const had=!!navigator.serviceWorker.controller;let reloaded=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!reloaded){reloaded=true;location.reload()}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(reg=>{reg.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')reg.update().catch(()=>{})})}).catch(e=>console.warn('sw',e))}
 async function boot(){loadLocal();
   try{await loadAll(false)}catch(e){$('#v-marches').innerHTML=`<div class="card"><h2>Données indisponibles</h2><p class="mute">Impossible de charger les données de marché (${esc(e.message)}). Vérifiez votre connexion puis rechargez la page.</p></div>`;$('#dataTxt').textContent='Données indisponibles';$('#dataDot').style.background='var(--r)';return}
   READY=true;route();updatePill();updateBadge();initSupabase();registerSW()}
