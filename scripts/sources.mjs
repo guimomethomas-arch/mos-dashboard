@@ -36,7 +36,28 @@ export function parseYahoo(res) {
   return { rows: [...m.values()].sort((x, y) => (x.d < y.d ? -1 : 1)), currency: meta.currency || null, name: meta.shortName || meta.longName || null, tz: meta.exchangeTimezoneName || null };
 }
 
+/** cours déjà téléchargés par scripts/fetch_yahoo.py (yfinance), s'ils existent */
+async function fromCache(sym, range) {
+  const dir = process.env.YAHOO_CACHE;
+  if (!dir) return null;
+  try {
+    const fs = await import('node:fs/promises');
+    const j = JSON.parse(await fs.readFile(`${dir}/${sym.replace(/[^A-Za-z0-9._-]/g, '_')}.json`, 'utf8'));
+    const m = new Map();
+    for (const [d, c, h, l, a] of j.rows || []) {
+      if (!/^\d{4}-\d\d-\d\d$/.test(d) || !(c > 0)) continue;
+      m.set(d, { d, c, h: h > 0 ? Math.max(h, c) : c, l: l > 0 ? Math.min(l, c) : c, a: a > 0 ? a : c });
+    }
+    let rows = [...m.values()].sort((x, y) => (x.d < y.d ? -1 : 1));
+    if (!rows.length) return null;
+    if (range) rows = rows.slice(-5);
+    return { rows, currency: j.currency || null, name: j.name || null, tz: null, via: 'yfinance' };
+  } catch { return null; }
+}
+
 export async function fetchYahoo(sym, { start, range } = {}) {
+  const cached = await fromCache(sym, range);
+  if (cached) return cached;
   const p1 = Math.floor(Date.parse((start || '2006-01-01') + 'T00:00:00Z') / 1000);
   const p2 = Math.floor(Date.now() / 1000) + 86400;
   const qs = range ? `range=${range}` : `period1=${p1}&period2=${p2}`;

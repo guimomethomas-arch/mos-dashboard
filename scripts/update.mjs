@@ -96,7 +96,7 @@ for (const s of symbols) {
     rows = clean(rows);
     checkAgainst(rows, prevRows);
     prices.assets[s] = encodeRows(rows, ADJ.has(s));
-    status.series[s] = { ok: true, source: 'Yahoo Finance', last: rows[rows.length - 1].d, bars: rows.length };
+    status.series[s] = { ok: true, source: y.via === 'yfinance' ? 'Yahoo Finance (yfinance)' : 'Yahoo Finance', last: rows[rows.length - 1].d, bars: rows.length };
     okCount++;
   } catch (e) {
     const msg = 'Yahoo : ' + e.message;

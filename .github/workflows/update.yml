@@ -27,9 +27,21 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Télécharger les cours Yahoo Finance (yfinance)
+        run: |
+          pip install --quiet --upgrade yfinance
+          mkdir -p .cache
+          node scripts/symbols.mjs > .cache/symbols.json
+          python scripts/fetch_yahoo.py .cache/symbols.json
+        env:
+          YAHOO_CACHE: .cache/yahoo
       - name: Récupérer les données, calculer le MOS, envoyer les alertes
         run: node scripts/update.mjs
         env:
+          YAHOO_CACHE: .cache/yahoo
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           NTFY_SERVER: ${{ secrets.NTFY_SERVER }}
           NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
