@@ -12,7 +12,7 @@ Cette version fonctionne seule, **gratuitement**, avec un unique compte GitHub :
 | Widget d'écran d'accueil | Scriptable (iPhone) ou KWGT (Android) | 0 € |
 | Synchronisation du portefeuille ordinateur ↔ téléphone | Supabase, **optionnel** | 0 € |
 
-Données : Yahoo Finance (cours quotidiens depuis 2006, secours Stooq), FRED (macro américaine, sans clé), CAPE de Robert Shiller. L'instantané réel du 1er décembre 2026 est inclus : le site fonctionne dès la mise en ligne.
+Données : Yahoo Finance via la bibliothèque yfinance (cours quotidiens depuis 2006 ; Yahoo bloque les requêtes directes depuis GitHub), FRED (macro américaine), CAPE de Robert Shiller. Si FRED ne répond pas depuis GitHub, les dernières valeurs publiées sont conservées : ajoutez une clé gratuite `FRED_API_KEY` pour utiliser l'API officielle. L'instantané réel du 1er décembre 2026 est inclus : le site fonctionne dès la mise en ligne.
 
 ---
 
