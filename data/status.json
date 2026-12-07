@@ -1,6 +1,137 @@
 {
- "updatedAt": "2026-12-01T09:31:00Z",
- "note": "Instantané initial (Yahoo Finance via Firecrawl, FRED, Shiller). Remplacé à la première exécution du workflow.",
- "series": {},
- "macro": {}
+ "updatedAt": "2026-12-07T08:54:36Z",
+ "series": {
+  "^GSPC": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-04",
+   "bars": 5264
+  },
+  "^NDX": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-04",
+   "bars": 5264
+  },
+  "IWDA.AS": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-07",
+   "bars": 4390
+  },
+  "^STOXX50E": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-07",
+   "bars": 4932
+  },
+  "^FCHI": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-07",
+   "bars": 5352
+  },
+  "^N225": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-07",
+   "bars": 5118
+  },
+  "^FTSE": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-07",
+   "bars": 5288
+  },
+  "EEM": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-04",
+   "bars": 5264
+  },
+  "BTC-USD": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-07",
+   "bars": 4465
+  },
+  "GLD": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-04",
+   "bars": 5264
+  },
+  "NVDA": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-04",
+   "bars": 5264
+  },
+  "^VIX": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-07",
+   "bars": 5268
+  }
+ },
+ "macro": {
+  "T10Y2Y": {
+   "ok": false,
+   "error": "The operation was aborted due to timeout",
+   "last": "2026-11"
+  },
+  "UNRATE": {
+   "ok": false,
+   "error": "The operation was aborted due to timeout",
+   "last": "2026-10"
+  },
+  "SAHMREALTIME": {
+   "ok": false,
+   "error": "FRED injoignable lors de cette exécution",
+   "last": "2026-10"
+  },
+  "CPIAUCSL": {
+   "ok": false,
+   "error": "FRED injoignable lors de cette exécution",
+   "last": "2026-09"
+  },
+  "FEDFUNDS": {
+   "ok": false,
+   "error": "FRED injoignable lors de cette exécution",
+   "last": "2026-10"
+  },
+  "BAMLH0A0HYM2": {
+   "ok": false,
+   "error": "FRED injoignable lors de cette exécution",
+   "last": "2026-11"
+  },
+  "NFCI": {
+   "ok": false,
+   "error": "FRED injoignable lors de cette exécution",
+   "last": "2026-11"
+  },
+  "DGS10": {
+   "ok": false,
+   "error": "FRED injoignable lors de cette exécution",
+   "last": "2026-11"
+  },
+  "ECBDFR": {
+   "ok": false,
+   "error": "FRED injoignable lors de cette exécution",
+   "last": "2026-11"
+  }
+ },
+ "notes": [],
+ "shiller": {
+  "ok": true,
+  "last": "2026-12"
+ },
+ "ok": 12,
+ "total": 12,
+ "notifications": {
+  "channels": [
+   "ntfy"
+  ],
+  "sent": 1
+ }
 }
