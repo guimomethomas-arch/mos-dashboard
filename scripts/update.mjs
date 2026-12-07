@@ -14,7 +14,7 @@ import { notify, channels } from './notify.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const P = f => path.join(ROOT, f);
 const START = '2006-01-01';
-const ADJ = new Set(['EEM']);           // séries reconstruites à partir des cours ajustés des dividendes
+const ADJ = new Set(['EEM', ...E.ASSETS.filter(a => a.single).map(a => a.s)]); // séries reconstruites à partir des cours ajustés des dividendes
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const readJSON = async (f, d = null) => { try { return JSON.parse(await fs.readFile(P(f), 'utf8')); } catch { return d; } };
 const writeJSON = async (f, o, pretty = false) => { await fs.mkdir(path.dirname(P(f)), { recursive: true }); await fs.writeFile(P(f), JSON.stringify(o, null, pretty ? 1 : 0) + '\n'); };
