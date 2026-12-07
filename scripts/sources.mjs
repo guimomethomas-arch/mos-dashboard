@@ -116,7 +116,7 @@ export async function fetchFred(id, start) {
     const j = await r.json();
     return (j.observations || []).filter(o => o.value !== '.' && isFinite(+o.value)).map(o => [o.date, +o.value]);
   }
-  const r = await get(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}&cosd=${start}`);
+  const r = await get(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}&cosd=${start}`, { tries: 2, timeout: 20000 });
   return parseFredCsv(await r.text());
 }
 /** moyenne mensuelle (comme l'agrégation « frequency=m » de FRED) → [['AAAA-MM', valeur]] */

@@ -118,7 +118,14 @@ prices.meta = { asOf: nowISO, source: 'Yahoo Finance (API chart), clôtures quot
 /* ============================ 2. macro, valorisation, change ============================ */
 const macro = await readJSON('data/macro.json', { fred: {}, shiller: null, fx: {} });
 const FRED = { T10Y2Y: 'avg', UNRATE: 'm', SAHMREALTIME: 'm', CPIAUCSL: 'yoy', FEDFUNDS: 'm', BAMLH0A0HYM2: 'avg', NFCI: 'avg', DGS10: 'avg', ECBDFR: 'avg' };
+let fredFails = 0;
 for (const [id, mode] of Object.entries(FRED)) {
+  if (fredFails >= 2) {
+    // FRED injoignable : inutile d'attendre les autres séries, on garde les dernières valeurs publiées
+    const L = macro.fred[id];
+    status.macro[id] = { ok: false, error: 'FRED injoignable lors de cette exécution', last: L && L.length ? L[L.length - 1][0] : null };
+    continue;
+  }
   try {
     const obs = await fetchFred(id, mode === 'yoy' ? '2003-01-01' : '2004-01-01');
     let mo = monthly(obs);
@@ -126,7 +133,10 @@ for (const [id, mode] of Object.entries(FRED)) {
     if (mo.length < 12) throw new Error('trop peu de données');
     macro.fred[id] = mo;
     status.macro[id] = { ok: true, last: mo[mo.length - 1][0] };
+    fredFails = 0;
   } catch (e) {
+    fredFails++;
+    console.log(`  FRED ${id} ✗ ${e.message}`);
     const L = macro.fred[id];
     status.macro[id] = { ok: false, error: e.message, last: L && L.length ? L[L.length - 1][0] : null };
   }
