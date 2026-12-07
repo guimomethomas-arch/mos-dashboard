@@ -39,9 +39,12 @@ const ASSETS=[
  {s:'BTC-USD',n:'Bitcoin',z:'Monde',k:'Crypto',cur:'USD',t:'BTC/USD, cotation 7 j/7',crypto:1},
  {s:'GLD',n:'Or',z:'Monde',k:'Matières premières',cur:'USD',t:'ETF SPDR Gold Shares (GLD, USD)'},
  {s:'NVDA',n:'NVIDIA',z:'États-Unis',k:'Actions',cur:'USD',t:'Action NVIDIA (Nasdaq, USD), cours ajustés des divisions et des dividendes. Action individuelle : exclue de la calibration et de la moyenne des marchés',mac:'US',single:1},
- {s:'BAYN.DE',n:'Bayer',z:'Allemagne',k:'Actions',cur:'EUR',t:'Action Bayer (Xetra, EUR), cours ajustés des dividendes. Action individuelle : exclue de la calibration et de la moyenne des marchés',mac:'EU',single:1}];
+ {s:'BAYN.DE',n:'Bayer',z:'Allemagne',k:'Actions',cur:'EUR',t:'Action Bayer (Xetra, EUR), cours ajustés des dividendes. Action individuelle : exclue de la calibration et de la moyenne des marchés',mac:'EU',single:1},
+ {s:'ALO.PA',n:'Alstom',z:'France',k:'Actions',cur:'EUR',t:'Action Alstom (Euronext Paris, EUR), cours ajustés des dividendes. Action individuelle : exclue de la calibration et de la moyenne des marchés',mac:'EU',single:1},
+ {s:'FGR.PA',n:'Eiffage',z:'France',k:'Actions',cur:'EUR',t:'Action Eiffage (Euronext Paris, EUR), cours ajustés des dividendes. Action individuelle : exclue de la calibration et de la moyenne des marchés',mac:'EU',single:1},
+ {s:'SAF.PA',n:'Safran',z:'France',k:'Actions',cur:'EUR',t:'Action Safran (Euronext Paris, EUR), cours ajustés des dividendes. Action individuelle : exclue de la calibration et de la moyenne des marchés',mac:'EU',single:1}];
 const COMPS=[['trend','Tendance'],['mom','Momentum'],['vol','Volatilité & risque'],['val','Valorisation'],['macro','Macroéconomie'],['sent','Sentiment']];
-const DEF={v:3,weights:{trend:25,mom:15,vol:20,val:15,macro:15,sent:10},th:{renf:80,achat:60,cons:40,prud:75},ref:'IWDA.AS',sel:'IWDA.AS',
+const DEF={v:4,weights:{trend:25,mom:15,vol:20,val:15,macro:15,sent:10},th:{renf:80,achat:60,cons:40,prud:75},ref:'IWDA.AS',sel:'IWDA.AS',
  smart:{t:[20,40,60,80],m:[0.5,0.75,1,1.25,1.5]},dip:{t:[-5,-10,-20],m:[0.8,1,1.5,2]},
  custom:[{ind:'mos',op:'>',val:65,mult:1.75},{ind:'dd52',op:'<',val:-15,mult:1.5},{ind:'risk',op:'>',val:80,mult:0.5}],
  sim:{asset:'IWDA.AS',start:'2012-01-02',years:14,initial:5000,amt:300,freq:'M',fee:0.1,feeFix:0,cash:2,tax:30,rf:2,strats:['dca','smart','lump','dip','custom'],maxMult:3},

@@ -87,7 +87,7 @@ Modifiable directement sur GitHub (icône crayon). Le site propose aussi, dans l
 | `sig_change` | le signal change (ex. CONSERVATION → ATTENTE) | — |
 | `opp` | le signal devient ACHAT PROGRESSIF ou RENFORCEMENT | — |
 
-Actifs (`sym`) : `^GSPC` S&P 500, `^NDX` Nasdaq 100, `IWDA.AS` MSCI World, `^STOXX50E` Euro Stoxx 50, `^FCHI` CAC 40, `^N225` Nikkei 225, `^FTSE` FTSE 100, `EEM` marchés émergents, `BTC-USD` Bitcoin, `GLD` or, `NVDA` NVIDIA, `BAYN.DE` Bayer.
+Actifs (`sym`) : `^GSPC` S&P 500, `^NDX` Nasdaq 100, `IWDA.AS` MSCI World, `^STOXX50E` Euro Stoxx 50, `^FCHI` CAC 40, `^N225` Nikkei 225, `^FTSE` FTSE 100, `EEM` marchés émergents, `BTC-USD` Bitcoin, `GLD` or, `NVDA` NVIDIA, `BAYN.DE` Bayer, `ALO.PA` Alstom, `FGR.PA` Eiffage, `SAF.PA` Safran.
 
 Options : `"ref"` choisit l'indice du résumé quotidien et du widget ; `"model": {"weights": {"trend": 25, "mom": 15, "vol": 20, "val": 15, "macro": 15, "sent": 10}, "th": {"renf": 80, "achat": 60, "cons": 40, "prud": 75}}` aligne le serveur sur des pondérations ou seuils modifiés dans le site.
 
