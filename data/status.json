@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-07T08:54:36Z",
+ "updatedAt": "2026-12-08T07:50:48Z",
  "series": {
   "^GSPC": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-04",
-   "bars": 5264
+   "last": "2026-12-07",
+   "bars": 5265
   },
   "^NDX": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-04",
-   "bars": 5264
+   "last": "2026-12-07",
+   "bars": 5265
   },
   "IWDA.AS": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-07",
-   "bars": 4390
+   "last": "2026-12-04",
+   "bars": 4389
   },
   "^STOXX50E": {
    "ok": true,
@@ -34,8 +34,8 @@
   "^N225": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-07",
-   "bars": 5118
+   "last": "2026-12-08",
+   "bars": 5119
   },
   "^FTSE": {
    "ok": true,
@@ -46,26 +46,50 @@
   "EEM": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-04",
-   "bars": 5264
+   "last": "2026-12-07",
+   "bars": 5265
   },
   "BTC-USD": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-07",
-   "bars": 4465
+   "last": "2026-12-08",
+   "bars": 4466
   },
   "GLD": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-04",
-   "bars": 5264
+   "last": "2026-12-07",
+   "bars": 5265
   },
   "NVDA": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-07",
+   "bars": 5265
+  },
+  "BAYN.DE": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
    "last": "2026-12-04",
-   "bars": 5264
+   "bars": 5269
+  },
+  "ALO.PA": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-04",
+   "bars": 5343
+  },
+  "FGR.PA": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-04",
+   "bars": 5352
+  },
+  "SAF.PA": {
+   "ok": true,
+   "source": "Yahoo Finance (yfinance)",
+   "last": "2026-12-04",
+   "bars": 5352
   },
   "^VIX": {
    "ok": true,
@@ -126,12 +150,12 @@
   "ok": true,
   "last": "2026-12"
  },
- "ok": 12,
- "total": 12,
+ "ok": 16,
+ "total": 16,
  "notifications": {
   "channels": [
    "ntfy"
   ],
-  "sent": 1
+  "sent": 0
  }
 }
