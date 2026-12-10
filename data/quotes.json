@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-09T07:02:29Z",
+ "updatedAt": "2026-12-10T10:43:27Z",
  "quotes": {
   "CW8.PA": {
-   "px": 693.81,
+   "px": 692.72,
    "cur": "EUR",
-   "d": "2026-12-07",
+   "d": "2026-12-10",
    "name": "Amundi MSCI World Swap UCITS ET"
   },
   "ESE.PA": {
-   "px": 33.7141,
+   "px": 33.6956,
    "cur": "EUR",
-   "d": "2026-12-07",
+   "d": "2026-12-10",
    "name": "BNP Paribas Easy S&P 500 UCITS "
   }
  }

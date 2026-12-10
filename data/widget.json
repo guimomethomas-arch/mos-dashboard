@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-09T07:02:29Z",
+ "updatedAt": "2026-12-10T10:43:27Z",
  "url": "https://guimomethomas-arch.github.io/mos-dashboard/",
  "ref": {
   "s": "IWDA.AS",
   "n": "MSCI World",
-  "mos": 50,
+  "mos": 46,
   "label": "Neutre",
   "color": "#f2a33a",
   "sig": "CONS",
   "sigLabel": "CONSERVATION",
-  "risk": 61,
+  "risk": 60,
   "riskLabel": "Élevé",
-  "chg1d": -0.01442,
-  "px": 127.78,
+  "chg1d": -0.006,
+  "px": 127.6,
   "cur": "EUR",
-  "date": "2026-12-07"
+  "date": "2026-12-10"
  },
- "avgEquity": 31,
+ "avgEquity": 30,
  "markets": [
   {
    "s": "^GSPC",
@@ -28,10 +28,10 @@
    "sigLabel": "ATTENTE",
    "risk": 69,
    "riskLabel": "Élevé",
-   "chg1d": 0.00478,
-   "px": 7257.08,
+   "chg1d": 0.00014,
+   "px": 7258.07,
    "cur": "USD",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   {
    "s": "^NDX",
@@ -41,27 +41,27 @@
    "color": "#ff4d4d",
    "sig": "ATT",
    "sigLabel": "ATTENTE",
-   "risk": 74,
+   "risk": 73,
    "riskLabel": "Élevé",
-   "chg1d": 0.00897,
-   "px": 26691.4,
+   "chg1d": 0.00603,
+   "px": 26852.4,
    "cur": "USD",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   {
    "s": "IWDA.AS",
    "n": "MSCI World",
-   "mos": 50,
+   "mos": 46,
    "label": "Neutre",
    "color": "#f2a33a",
    "sig": "CONS",
    "sigLabel": "CONSERVATION",
-   "risk": 61,
+   "risk": 60,
    "riskLabel": "Élevé",
-   "chg1d": -0.01442,
-   "px": 127.78,
+   "chg1d": -0.006,
+   "px": 127.6,
    "cur": "EUR",
-   "date": "2026-12-07"
+   "date": "2026-12-10"
   },
   {
    "s": "^STOXX50E",
@@ -73,10 +73,10 @@
    "sigLabel": "ATTENTE",
    "risk": 57,
    "riskLabel": "Élevé",
-   "chg1d": -0.00235,
-   "px": 6173.87,
+   "chg1d": -0.00648,
+   "px": 6170.04,
    "cur": "EUR",
-   "date": "2026-12-08"
+   "date": "2026-12-10"
   },
   {
    "s": "^FCHI",
@@ -86,12 +86,12 @@
    "color": "#ef6b5b",
    "sig": "ATT",
    "sigLabel": "ATTENTE",
-   "risk": 57,
+   "risk": 56,
    "riskLabel": "Élevé",
-   "chg1d": -0.00435,
-   "px": 8310.46,
+   "chg1d": -0.00471,
+   "px": 8336.29,
    "cur": "EUR",
-   "date": "2026-12-08"
+   "date": "2026-12-10"
   },
   {
    "s": "^N225",
@@ -101,27 +101,27 @@
    "color": "#ef6b5b",
    "sig": "ATT",
    "sigLabel": "ATTENTE",
-   "risk": 70,
+   "risk": 69,
    "riskLabel": "Élevé",
-   "chg1d": -0.01095,
-   "px": 59355,
+   "chg1d": 0.00773,
+   "px": 59814,
    "cur": "JPY",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
    "s": "^FTSE",
    "n": "FTSE 100",
-   "mos": 38,
+   "mos": 37,
    "label": "Défavorable",
    "color": "#ef6b5b",
    "sig": "ATT",
    "sigLabel": "ATTENTE",
-   "risk": 54,
+   "risk": 53,
    "riskLabel": "Modéré",
-   "chg1d": -0.0023,
-   "px": 10951.7,
+   "chg1d": -0.00472,
+   "px": 10926.4,
    "cur": "GBP",
-   "date": "2026-12-08"
+   "date": "2026-12-10"
   },
   {
    "s": "EEM",
@@ -131,12 +131,12 @@
    "color": "#ff4d4d",
    "sig": "PRUD",
    "sigLabel": "PRUDENCE",
-   "risk": 86,
+   "risk": 85,
    "riskLabel": "Très élevé",
-   "chg1d": 0.00672,
-   "px": 58.42,
+   "chg1d": 0.00993,
+   "px": 59,
    "cur": "USD",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   {
    "s": "BTC-USD",
@@ -146,102 +146,102 @@
    "color": "#ff4d4d",
    "sig": "PRUD",
    "sigLabel": "PRUDENCE",
-   "risk": 99,
+   "risk": 100,
    "riskLabel": "Très élevé",
-   "chg1d": 0.00664,
-   "px": 47718.1,
+   "chg1d": -0.05109,
+   "px": 47844.1,
    "cur": "USD",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
    "s": "GLD",
    "n": "Or",
-   "mos": 5,
+   "mos": 6,
    "label": "Très défavorable",
    "color": "#ff4d4d",
    "sig": "PRUD",
    "sigLabel": "PRUDENCE",
-   "risk": 88,
+   "risk": 87,
    "riskLabel": "Très élevé",
-   "chg1d": -0.00511,
-   "px": 344.61,
+   "chg1d": 0.0235,
+   "px": 352.71,
    "cur": "USD",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   {
    "s": "NVDA",
    "n": "NVIDIA",
-   "mos": 13,
+   "mos": 11,
    "label": "Très défavorable",
    "color": "#ff4d4d",
    "sig": "PRUD",
    "sigLabel": "PRUDENCE",
-   "risk": 98,
+   "risk": 97,
    "riskLabel": "Très élevé",
-   "chg1d": -0.00772,
-   "px": 129.86,
+   "chg1d": 0.02279,
+   "px": 132.82,
    "cur": "USD",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   {
    "s": "BAYN.DE",
    "n": "Bayer",
-   "mos": 82,
+   "mos": 80,
    "label": "Très favorable",
    "color": "#22c06e",
    "sig": "RENF",
    "sigLabel": "RENFORCEMENT",
    "risk": 50,
    "riskLabel": "Modéré",
-   "chg1d": -0.0076,
-   "px": 54.82,
+   "chg1d": -0.00765,
+   "px": 54.48,
    "cur": "EUR",
-   "date": "2026-12-07"
+   "date": "2026-12-10"
   },
   {
    "s": "ALO.PA",
    "n": "Alstom",
-   "mos": 18,
+   "mos": 17,
    "label": "Très défavorable",
    "color": "#ff4d4d",
    "sig": "PRUD",
    "sigLabel": "PRUDENCE",
-   "risk": 93,
+   "risk": 92,
    "riskLabel": "Très élevé",
-   "chg1d": -0.01138,
-   "px": 9.21,
+   "chg1d": -0.00155,
+   "px": 9.04,
    "cur": "EUR",
-   "date": "2026-12-07"
+   "date": "2026-12-10"
   },
   {
    "s": "FGR.PA",
    "n": "Eiffage",
-   "mos": 31,
+   "mos": 32,
    "label": "Défavorable",
    "color": "#ef6b5b",
    "sig": "ATT",
    "sigLabel": "ATTENTE",
-   "risk": 66,
+   "risk": 63,
    "riskLabel": "Élevé",
-   "chg1d": 0.0027,
-   "px": 111.3,
+   "chg1d": 0.00133,
+   "px": 112.55,
    "cur": "EUR",
-   "date": "2026-12-07"
+   "date": "2026-12-10"
   },
   {
    "s": "SAF.PA",
    "n": "Safran",
-   "mos": 50,
-   "label": "Neutre",
-   "color": "#f2a33a",
-   "sig": "CONS",
-   "sigLabel": "CONSERVATION",
-   "risk": 74,
+   "mos": 67,
+   "label": "Favorable",
+   "color": "#5bd08f",
+   "sig": "ACHAT",
+   "sigLabel": "ACHAT PROGRESSIF",
+   "risk": 63,
    "riskLabel": "Élevé",
-   "chg1d": -0.00581,
-   "px": 308.2,
+   "chg1d": 0.00284,
+   "px": 317.9,
    "cur": "EUR",
-   "date": "2026-12-07"
+   "date": "2026-12-10"
   }
  ]
 }
