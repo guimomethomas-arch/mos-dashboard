@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-11T11:44:41Z",
+ "updatedAt": "2026-12-12T11:57:23Z",
  "series": {
   "^GSPC": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-10",
-   "bars": 5268
+   "last": "2026-12-11",
+   "bars": 5269
   },
   "^NDX": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-10",
-   "bars": 5268
+   "last": "2026-12-11",
+   "bars": 5269
   },
   "IWDA.AS": {
    "ok": true,
@@ -46,26 +46,26 @@
   "EEM": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-10",
-   "bars": 5268
+   "last": "2026-12-11",
+   "bars": 5269
   },
   "BTC-USD": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-11",
-   "bars": 4469
+   "last": "2026-12-12",
+   "bars": 4470
   },
   "GLD": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-10",
-   "bars": 5268
+   "last": "2026-12-11",
+   "bars": 5269
   },
   "NVDA": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-10",
-   "bars": 5268
+   "last": "2026-12-11",
+   "bars": 5269
   },
   "BAYN.DE": {
    "ok": true,
@@ -156,6 +156,6 @@
   "channels": [
    "ntfy"
   ],
-  "sent": 1
+  "sent": 0
  }
 }
