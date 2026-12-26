@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T02:44:21Z",
+ "updatedAt": "2026-12-26T02:33:50Z",
  "series": {
   "^GSPC": {
    "ok": true,
@@ -16,8 +16,8 @@
   "IWDA.AS": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-23",
-   "bars": 4400
+   "last": "2026-12-24",
+   "bars": 4401
   },
   "^STOXX50E": {
    "ok": true,
@@ -34,8 +34,8 @@
   "^N225": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-25",
-   "bars": 5132
+   "last": "2026-12-24",
+   "bars": 5131
   },
   "^FTSE": {
    "ok": true,
@@ -52,8 +52,8 @@
   "BTC-USD": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-25",
-   "bars": 4482
+   "last": "2026-12-26",
+   "bars": 4483
   },
   "GLD": {
    "ok": true,
@@ -76,20 +76,20 @@
   "ALO.PA": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-23",
-   "bars": 5356
+   "last": "2026-12-24",
+   "bars": 5357
   },
   "FGR.PA": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-23",
-   "bars": 5365
+   "last": "2026-12-24",
+   "bars": 5366
   },
   "SAF.PA": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-23",
-   "bars": 5365
+   "last": "2026-12-24",
+   "bars": 5366
   },
   "^VIX": {
    "ok": true,
