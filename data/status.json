@@ -1,41 +1,41 @@
 {
- "updatedAt": "2026-12-26T02:33:50Z",
+ "updatedAt": "2026-12-29T04:22:21Z",
  "series": {
   "^GSPC": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-24",
-   "bars": 5278
+   "last": "2026-12-28",
+   "bars": 5279
   },
   "^NDX": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-24",
-   "bars": 5278
+   "last": "2026-12-28",
+   "bars": 5279
   },
   "IWDA.AS": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-24",
-   "bars": 4401
+   "last": "2026-12-28",
+   "bars": 4403
   },
   "^STOXX50E": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-24",
+   "last": "2026-12-28",
    "bars": 4945
   },
   "^FCHI": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-24",
-   "bars": 5365
+   "last": "2026-12-28",
+   "bars": 5366
   },
   "^N225": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-24",
-   "bars": 5131
+   "last": "2026-12-29",
+   "bars": 5134
   },
   "^FTSE": {
    "ok": true,
@@ -46,32 +46,32 @@
   "EEM": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-24",
-   "bars": 5278
+   "last": "2026-12-28",
+   "bars": 5279
   },
   "BTC-USD": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-26",
-   "bars": 4483
+   "last": "2026-12-29",
+   "bars": 4486
   },
   "GLD": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-24",
-   "bars": 5278
+   "last": "2026-12-28",
+   "bars": 5279
   },
   "NVDA": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-24",
-   "bars": 5278
+   "last": "2026-12-28",
+   "bars": 5279
   },
   "BAYN.DE": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-23",
-   "bars": 5282
+   "last": "2026-12-28",
+   "bars": 5283
   },
   "ALO.PA": {
    "ok": true,
@@ -94,8 +94,8 @@
   "^VIX": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-24",
-   "bars": 5281
+   "last": "2026-12-28",
+   "bars": 5282
   }
  },
  "macro": {
