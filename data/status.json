@@ -1,35 +1,35 @@
 {
- "updatedAt": "2026-12-31T02:58:32Z",
+ "updatedAt": "2027-01-01T03:04:40Z",
  "series": {
   "^GSPC": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-30",
-   "bars": 5281
+   "last": "2026-12-31",
+   "bars": 5282
   },
   "^NDX": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-30",
-   "bars": 5281
+   "last": "2026-12-31",
+   "bars": 5282
   },
   "IWDA.AS": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-29",
-   "bars": 4404
+   "last": "2026-12-30",
+   "bars": 4405
   },
   "^STOXX50E": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-30",
-   "bars": 4947
+   "last": "2026-12-31",
+   "bars": 4948
   },
   "^FCHI": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-30",
-   "bars": 5368
+   "last": "2026-12-31",
+   "bars": 5369
   },
   "^N225": {
    "ok": true,
@@ -40,62 +40,62 @@
   "^FTSE": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-30",
-   "bars": 5303
+   "last": "2026-12-31",
+   "bars": 5304
   },
   "EEM": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-30",
-   "bars": 5281
+   "last": "2026-12-31",
+   "bars": 5282
   },
   "BTC-USD": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-31",
-   "bars": 4488
+   "last": "2027-01-01",
+   "bars": 4489
   },
   "GLD": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-30",
-   "bars": 5281
+   "last": "2026-12-31",
+   "bars": 5282
   },
   "NVDA": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-30",
-   "bars": 5281
+   "last": "2026-12-31",
+   "bars": 5282
   },
   "BAYN.DE": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-29",
-   "bars": 5284
+   "last": "2026-12-30",
+   "bars": 5285
   },
   "ALO.PA": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-29",
-   "bars": 5359
+   "last": "2026-12-30",
+   "bars": 5360
   },
   "FGR.PA": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-29",
-   "bars": 5368
+   "last": "2026-12-30",
+   "bars": 5369
   },
   "SAF.PA": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-29",
-   "bars": 5368
+   "last": "2026-12-30",
+   "bars": 5369
   },
   "^VIX": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-30",
-   "bars": 5284
+   "last": "2026-12-31",
+   "bars": 5285
   }
  },
  "macro": {
