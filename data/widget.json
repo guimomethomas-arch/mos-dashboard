@@ -1,22 +1,22 @@
 {
- "updatedAt": "2027-01-01T03:04:40Z",
+ "updatedAt": "2027-01-02T02:52:29Z",
  "url": "https://guimomethomas-arch.github.io/mos-dashboard/",
  "ref": {
   "s": "IWDA.AS",
   "n": "MSCI World",
-  "mos": 60,
-  "label": "Neutre",
-  "color": "#f2a33a",
-  "sig": "CONS",
-  "sigLabel": "CONSERVATION",
-  "risk": 50,
+  "mos": 63,
+  "label": "Favorable",
+  "color": "#5bd08f",
+  "sig": "ACHAT",
+  "sigLabel": "ACHAT PROGRESSIF",
+  "risk": 51,
   "riskLabel": "Modéré",
-  "chg1d": -0.00068,
-  "px": 132.57,
+  "chg1d": -0.00543,
+  "px": 131.85,
   "cur": "EUR",
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
- "avgEquity": 39,
+ "avgEquity": 40,
  "markets": [
   {
    "s": "^GSPC",
@@ -51,17 +51,17 @@
   {
    "s": "IWDA.AS",
    "n": "MSCI World",
-   "mos": 60,
-   "label": "Neutre",
-   "color": "#f2a33a",
-   "sig": "CONS",
-   "sigLabel": "CONSERVATION",
-   "risk": 50,
+   "mos": 63,
+   "label": "Favorable",
+   "color": "#5bd08f",
+   "sig": "ACHAT",
+   "sigLabel": "ACHAT PROGRESSIF",
+   "risk": 51,
    "riskLabel": "Modéré",
-   "chg1d": -0.00068,
-   "px": 132.57,
+   "chg1d": -0.00543,
+   "px": 131.85,
    "cur": "EUR",
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   {
    "s": "^STOXX50E",
@@ -146,12 +146,12 @@
    "color": "#ff4d4d",
    "sig": "PRUD",
    "sigLabel": "PRUDENCE",
-   "risk": 87,
+   "risk": 90,
    "riskLabel": "Très élevé",
-   "chg1d": -0.01287,
-   "px": 49295.5,
+   "chg1d": -0.04286,
+   "px": 47209.4,
    "cur": "USD",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "s": "GLD",
@@ -201,32 +201,32 @@
   {
    "s": "ALO.PA",
    "n": "Alstom",
-   "mos": 19,
+   "mos": 20,
    "label": "Très défavorable",
    "color": "#ff4d4d",
    "sig": "ATT",
    "sigLabel": "ATTENTE",
-   "risk": 72,
+   "risk": 73,
    "riskLabel": "Élevé",
-   "chg1d": -0.00726,
-   "px": 9.29,
+   "chg1d": 0.00194,
+   "px": 9.31,
    "cur": "EUR",
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   {
    "s": "FGR.PA",
    "n": "Eiffage",
-   "mos": 25,
+   "mos": 31,
    "label": "Défavorable",
    "color": "#ef6b5b",
    "sig": "ATT",
    "sigLabel": "ATTENTE",
-   "risk": 62,
-   "riskLabel": "Élevé",
-   "chg1d": 0.00177,
-   "px": 113,
+   "risk": 54,
+   "riskLabel": "Modéré",
+   "chg1d": -0.00133,
+   "px": 112.85,
    "cur": "EUR",
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   {
    "s": "SAF.PA",
@@ -236,12 +236,12 @@
    "color": "#5bd08f",
    "sig": "ACHAT",
    "sigLabel": "ACHAT PROGRESSIF",
-   "risk": 50,
+   "risk": 52,
    "riskLabel": "Modéré",
-   "chg1d": -0.00151,
-   "px": 330.7,
+   "chg1d": -0.00605,
+   "px": 328.7,
    "cur": "EUR",
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   }
  ]
 }

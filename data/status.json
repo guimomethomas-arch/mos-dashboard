@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T03:04:40Z",
+ "updatedAt": "2027-01-02T02:52:29Z",
  "series": {
   "^GSPC": {
    "ok": true,
@@ -16,8 +16,8 @@
   "IWDA.AS": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-30",
-   "bars": 4405
+   "last": "2026-12-31",
+   "bars": 4406
   },
   "^STOXX50E": {
    "ok": true,
@@ -52,8 +52,8 @@
   "BTC-USD": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2027-01-01",
-   "bars": 4489
+   "last": "2027-01-02",
+   "bars": 4490
   },
   "GLD": {
    "ok": true,
@@ -76,20 +76,20 @@
   "ALO.PA": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-30",
-   "bars": 5360
+   "last": "2026-12-31",
+   "bars": 5361
   },
   "FGR.PA": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-30",
-   "bars": 5369
+   "last": "2026-12-31",
+   "bars": 5370
   },
   "SAF.PA": {
    "ok": true,
    "source": "Yahoo Finance (yfinance)",
-   "last": "2026-12-30",
-   "bars": 5369
+   "last": "2026-12-31",
+   "bars": 5370
   },
   "^VIX": {
    "ok": true,
@@ -156,6 +156,6 @@
   "channels": [
    "ntfy"
   ],
-  "sent": 1
+  "sent": 2
  }
 }
